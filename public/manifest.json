@@ -1,0 +1,9 @@
+{
+  "name": "메롱 그린마일리지",
+  "short_name": "그린마일리지",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f8f4",
+  "theme_color": "#2e7d32",
+  "icons": [{ "src": "/img/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

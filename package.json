@@ -1,0 +1,9 @@
+{
+  "name": "meong-green-mileage",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev public --d1 DB=green-mileage",
+    "deploy": "wrangler pages deploy public --project-name meong-green-mileage"
+  },
+  "devDependencies": { "wrangler": "^4" }
+}
