@@ -6,3 +6,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 video/out/
+
+# 비밀·임시 파일 (공개 저장소에 올리지 않음)
+/관리자.txt
+/*_image.png

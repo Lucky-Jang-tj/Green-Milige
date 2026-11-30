@@ -5,4 +5,4 @@ compatibility_date = "2026-11-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "green-mileage"
-database_id = "여기에-D1-database_id-입력"
+database_id = "5ea23b5c-402a-4c46-9513-90caadbb40fa"
