@@ -19,7 +19,8 @@ function run(args, { input, inherit = false, allowFail = false } = {}) {
 }
 
 // 1) 로그인 (브라우저가 열리면 Cloudflare에서 "허용" 클릭)
-if (!run(['whoami'], { allowFail: true }).out.includes('@')) run(['login'], { inherit: true });
+const who = run(['whoami'], { allowFail: true });
+if (!who.ok || /not authenticated/i.test(who.out)) run(['login'], { inherit: true });
 
 // 2) D1 데이터베이스 (이미 있으면 재사용)
 let id;
