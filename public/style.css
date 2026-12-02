@@ -47,7 +47,7 @@ details summary{cursor:pointer;font-weight:700;padding:4px 0}
 .mic.rec{background:var(--r)}
 .block{width:100%;margin-top:12px}
 /* 디자인 수정 2차 (2026-12-01) */
-.card.total{background:linear-gradient(135deg,#e8f3e8,#fff);border-color:var(--g)}
-.card.total:has(.n.neg){background:linear-gradient(135deg,#fdecea,#fff);border-color:var(--r)}
+.total{background:linear-gradient(135deg,#e8f3e8,#fff);border:1px solid var(--g);border-radius:12px}
+.total:has(.n.neg){background:linear-gradient(135deg,#fdecea,#fff);border-color:var(--r)}
 .total .n{letter-spacing:-1px}
 #give{width:100%;margin-top:12px;padding:14px;font-size:17px;font-weight:700}
