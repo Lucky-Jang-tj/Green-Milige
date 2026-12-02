@@ -2,6 +2,8 @@
 
 > 수업 과제용 시연 버전입니다. 학교 실제 데이터·로고·계정은 포함하지 않으며, 시연에는 가짜 학생 데이터만 사용합니다.
 
+배포 주소: https://meong-green-mileage.pages.dev
+
 Cloudflare Pages + Pages Functions + D1(DB) 로 동작하는 모바일 우선 웹앱입니다. 모든 데이터는 Cloudflare D1에 저장됩니다.
 
 ## 권한
@@ -29,3 +31,10 @@ npx wrangler pages secret put SETUP_KEY --project-name meong-green-mileage   # �
 - 로그인 5회 실패 시 10분 잠금, 세션 12시간.
 - Workers 무료 플랜은 CPU 시간 제한(10ms)으로 로그인 해시 계산이 실패(오류 1102)할 수 있습니다. 그 경우 환경변수 `PBKDF2_ITER` 를 `10000` 정도로 낮추거나 Workers 유료 플랜($5/월)을 사용하세요.
 - 로컬 테스트: `npm run dev` (로컬 D1 사용, 먼저 `npx wrangler d1 execute green-mileage --local --file=schema.sql`)
+
+## 화면 개선 내용 (AI가 만든 첫 버전에서 바꾼 것)
+- 헤더: 로고와 겹치는 "그린마일리지" 글자를 제거
+- 총점 카드: 상점이면 초록, 벌점이면 빨강 배경으로 한눈에 구분
+- 부여하기 버튼: 가로 전체로 넓히고 글자를 키워 스마트폰에서 누르기 쉽게 함
+
+자세한 이유는 `CHECKLIST.md`에 있습니다. 고치기 전 화면은 `screenshots/` 폴더에 있습니다.
