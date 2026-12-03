@@ -1,7 +1,7 @@
 # CHECKLIST
 
 - 앱 이름: 메롱 그린마일리지
-- 배포 주소: (배포 후 작성)
+- 배포 주소: https://meong-green-mileage.pages.dev
 - 저장소: https://github.com/Lucky-Jang-tj/Green-Milige
 
 | 축 | 항목 | AI가 처음 준 것 | 내가 바꾼 것 | 바꾼 이유 |
