@@ -1,0 +1,17 @@
+{
+  "name": "meong-green-mileage-video",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:trailer": "remotion render src/index.ts Trailer out/trailer.mp4 --concurrency=2",
+    "render:process": "remotion render src/index.ts Process out/process.mp4 --concurrency=2"
+  },
+  "dependencies": {
+    "@types/react": "^18",
+    "@remotion/cli": "^4",
+    "react": "^18",
+    "react-dom": "^18",
+    "remotion": "^4",
+    "typescript": "*"
+  }
+}
